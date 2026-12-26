@@ -1,0 +1,33 @@
+lean -j1 -o Entropy.olean Entropy.lean
+'Spectrum.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 -o Kernel.olean Kernel.lean
+'Spectrum.loss_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.loss_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.visible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.bernoulli' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.local_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.polynomial_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.close_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 -o Separation.olean Separation.lean
+'Spectrum.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.fixedSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.uniformGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 -o Geometry.olean Geometry.lean
+'Spectrum.input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.boundX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.face' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.flag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.tail_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.large_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+python -I check.py
+All four rational enclosures passed.
+146 diagrams at m=2
+Scaled level (2,1) on the excluded endpoint = 4035965984/3375
