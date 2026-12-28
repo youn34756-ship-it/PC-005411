@@ -1,0 +1,255 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+lean -j4 -o BaseImports.olean BaseImports.lean
+lean -j4 -o FiniteTable.olean FiniteTable.lean
+lean -j4 -o Geometry.olean Geometry.lean
+'Spectrum.face' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.large_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o SectionEq.olean SectionEq.lean
+'Spectrum.section_coords' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o FiniteLaw.olean FiniteLaw.lean
+'Spectrum.basePos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.wtNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.wtSelf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.wtSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.wtMax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.wtPush' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.wtMarginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.wtPairLe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.wtSame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.bitsSame' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o Gibbs.olean Gibbs.lean
+'Spectrum.gapStrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.gapSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.wtExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.gibbs' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ConditionalModel.olean ConditionalModel.lean
+'Spectrum.condTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o LawEntropy.olean LawEntropy.lean
+'Spectrum.independentBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.fiberOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.bitOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o SectionLaw.olean SectionLaw.lean
+'Spectrum.tupleEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.tableBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.lawOfRealized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.vectorSingleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.vectorPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.vectorTriple' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o Realization.olean Realization.lean
+'Spectrum.transportBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.realizedVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o SectionBounds.olean SectionBounds.lean
+'Spectrum.closureOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.conditionalBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.pairBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.coordIngleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.sectionBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.topConstraint' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o BinImports.olean BinImports.lean
+lean -j4 -o ProductLaw.olean ProductLaw.lean
+'Spectrum.productMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.productBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.productVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.combineRealizations' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o BitCarriers.olean BitCarriers.lean
+'Spectrum.binaryBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.constantBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.binaryRealization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.carryBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o FaceRealization.olean FaceRealization.lean
+'Spectrum.allSubsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.faceFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.faceRealization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.entireTopFace' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o SupportedFibers.olean SupportedFibers.lean
+'Spectrum.supportSumLe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.supportBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.noExtra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.inputRecover' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o MatchingLaw.olean MatchingLaw.lean
+'Spectrum.matchSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.sectionMatching' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o LogCertificates.olean LogCertificates.lean
+'Spectrum.logLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.binaryNinth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.logCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.binaryCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.threeLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o HeavyAtom.olean HeavyAtom.lean
+'Spectrum.binaryChord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.heavyExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.complementMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.atomEntropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.halfHeavy' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o LightCode.olean LightCode.lean
+'Spectrum.decoding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.pickSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.tailTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.priceTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o CodeCost.olean CodeCost.lean
+'Spectrum.centralExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.centralEvents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o BillAverage.olean BillAverage.lean
+'Spectrum.extraAverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.costRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.billAverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o CodeInequality.olean CodeInequality.lean
+'Spectrum.codeInequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o SmallLight.olean SmallLight.lean
+'Spectrum.feeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.logEighty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.smallBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.smallLight' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o CentralMass.olean CentralMass.lean
+'Spectrum.hitSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.centralMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.centralRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o TailCap.olean TailCap.lean
+'Spectrum.disjointMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.componentCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.jointCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o GroupEntropy.olean GroupEntropy.lean
+'Spectrum.twoPick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.threeMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.groupThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.tinyTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o Majorization.olean Majorization.lean
+'Spectrum.atomConcave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.mixAtoms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.threeCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.cappedTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ForbiddenRegion.olean ForbiddenRegion.lean
+'Spectrum.matchingExclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.coordExclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.excludedBand' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o Dilution.olean Dilution.lean
+'Spectrum.diluteNone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.diluteSome' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.diluteBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.gatedBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o EntropyCone.olean EntropyCone.lean
+'Spectrum.entropicAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.emptyZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.repeatEntropic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.dilutionRealized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.dilutionLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.coneAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o XorPlane.olean XorPlane.lean
+'Spectrum.countXor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.xorMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.xorRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o CoordinateBody.olean CoordinateBody.lean
+'Spectrum.byKind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.coordsSection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.xorValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o MissingSegment.olean MissingSegment.lean
+'Spectrum.sectionLineMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.missingSegment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.fullTopSegment' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o BiasedSquare.olean BiasedSquare.lean
+'Spectrum.coinBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.projectionBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.squareBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.outputMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.jointCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o BooleanCosts.olean BooleanCosts.lean
+'Spectrum.atomMul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.atomNone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.splitCoin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.andOrCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.andOrMixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.andOrOther' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o TwinDiagrams.olean TwinDiagrams.lean
+'Spectrum.twinRealized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.pairExchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.jointInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.jointOutput' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o TwinShape.olean TwinShape.lean
+'Spectrum.twinShape' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o TwoBlocks.olean TwoBlocks.lean
+'Spectrum.andOrBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.parityMixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.parityBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o GainBounds.olean GainBounds.lean
+'Spectrum.gainPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.lossCompare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.coinContinuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.gainContinuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.lossContinuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.selectGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.selectLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o BitBudget.olean BitBudget.lean
+'Spectrum.logHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.coinNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.coinUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.budgetLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.freeBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.freeBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o RealizedPrism.olean RealizedPrism.lean
+'Spectrum.combineShapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.blockFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.gainWidth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.realizedPrism' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o DiagramPush.olean DiagramPush.lean
+'Spectrum.supportSame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.pushBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.pushVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.pushIndependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ColoredGrid.olean ColoredGrid.lean
+'Spectrum.diagramRealized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.matchImage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.extractDiagram' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o GridEntropy.olean GridEntropy.lean
+'Spectrum.gridInputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.gridRecovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.gridTight' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o IntervalData.olean IntervalData.lean
+'Spectrum.carryAny' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.paddingEntropic' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o IntervalFormula.olean IntervalFormula.lean
+'Spectrum.paddingFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.sectionSegments' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o Posterior.olean Posterior.lean
+'Spectrum.posteriorSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.posteriorEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o Statistic.olean Statistic.lean
+'Spectrum.statisticBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o CommonStatistic.olean CommonStatistic.lean
+'Spectrum.posteriorSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.posteriorDetermined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.doubleMarkov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.betweenBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o EdgeEquality.olean EdgeEquality.lean
+'Spectrum.compressedBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.edgeEquality' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o BalanceRoot.olean BalanceRoot.lean
+'Spectrum.fullLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.tuneSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.tuneZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.barLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.barZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ParityCorrection.olean ParityCorrection.lean
+'Spectrum.oneTight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.barTight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.barMetrics' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o Rectification.olean Rectification.lean
+'Spectrum.tightAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.correctId' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o GeneratedSet.olean GeneratedSet.lean
+'Spectrum.generateAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.affineChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.edgeRule' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o Taper.olean Taper.lean
+'Spectrum.coinOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.taperWidth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.taper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.reachContinuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.reachZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o PC5411Revision.olean PC5411Revision.lean
+'Spectrum.chartRegion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.pc5411_revised' depends on axioms: [propext, Classical.choice, Quot.sound]

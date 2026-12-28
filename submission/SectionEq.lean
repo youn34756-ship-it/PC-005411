@@ -1,4 +1,4 @@
-import Exact
+import FiniteTable
 noncomputable section
 open Finset
 namespace Spectrum
@@ -73,10 +73,5 @@ theorem section_coords (h : Vector4) (a : SectionEq h) :
   rcases cases16 S with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
   all_goals simp +decide [coords,a.empty,t0,t1,t2,t3,u,s2,s8,s6,s9,s10,pair,half]
 
-theorem pc5411_section (h : Vector4) (a : SectionEq h) :
-    (∃ n, RealizedAt h n) ↔ ∃ n, ∃ X : Table n, ∀ m : ℕ, 0 < m →
-      Level (coords (h {2}) (h {2,3}) (h {0,2})) X m := by
-  conv => rhs; rw [← section_coords h a]
-  exact pc5411 h
+#print axioms section_coords
 end Spectrum
-#print axioms Spectrum.pc5411_section

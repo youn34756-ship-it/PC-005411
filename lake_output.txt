@@ -1,0 +1,356 @@
+✔ [2850/2932] Built BaseImports (1.6s)
+✔ [2851/2932] Built BinImports (1.6s)
+✔ [2852/2932] Built ChartBase (1.9s)
+✔ [2853/2932] Built FiniteTable (2.3s)
+ℹ [2854/2932] Built Geometry (2.3s)
+info: submission/Geometry.lean:16:0: 'Spectrum.face' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Geometry.lean:17:0: 'Spectrum.large_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2855/2932] Built Vertical (2.0s)
+info: submission/Vertical.lean:45:0: 'Spectrum.Sheets.vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Vertical.lean:46:0: 'Spectrum.Sheets.verticalAnalytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Vertical.lean:47:0: 'Spectrum.Sheets.triEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2856/2932] Built SectionEq (2.5s)
+info: submission/SectionEq.lean:76:0: 'Spectrum.section_coords' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2857/2932] Built Branch (1.9s)
+info: submission/Branch.lean:39:0: 'Spectrum.Sheets.implicitRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2858/2932] Built FiniteLaw (1.4s)
+info: submission/FiniteLaw.lean:79:0: 'Spectrum.basePos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/FiniteLaw.lean:80:0: 'Spectrum.wtNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/FiniteLaw.lean:81:0: 'Spectrum.wtSelf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/FiniteLaw.lean:82:0: 'Spectrum.wtSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/FiniteLaw.lean:83:0: 'Spectrum.wtMax' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/FiniteLaw.lean:84:0: 'Spectrum.wtPush' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/FiniteLaw.lean:85:0: 'Spectrum.wtMarginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/FiniteLaw.lean:86:0: 'Spectrum.wtPairLe' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/FiniteLaw.lean:87:0: 'Spectrum.wtSame' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/FiniteLaw.lean:88:0: 'Spectrum.bitsSame' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2859/2932] Built RationalCut (1.6s)
+info: submission/RationalCut.lean:47:0: 'Spectrum.Sheets.cutEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RationalCut.lean:48:0: 'Spectrum.Sheets.bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2860/2932] Built Gibbs (1.4s)
+info: submission/Gibbs.lean:65:0: 'Spectrum.gapStrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Gibbs.lean:66:0: 'Spectrum.gapSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Gibbs.lean:67:0: 'Spectrum.wtExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Gibbs.lean:68:0: 'Spectrum.gibbs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2861/2932] Built RootChart (1.6s)
+info: submission/RootChart.lean:42:0: 'Spectrum.Sheets.branchCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2862/2932] Built ConditionalModel (1.4s)
+info: submission/ConditionalModel.lean:56:0: 'Spectrum.condTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ConditionalModel.lean:57:0: 'Spectrum.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2863/2932] Built LawEntropy (1.3s)
+info: submission/LawEntropy.lean:66:0: 'Spectrum.independentBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LawEntropy.lean:67:0: 'Spectrum.fiberOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LawEntropy.lean:68:0: 'Spectrum.bitOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2864/2932] Built FiniteRecipe (1.8s)
+info: submission/FiniteRecipe.lean:65:0: 'Spectrum.Sheets.differenceEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/FiniteRecipe.lean:66:0: 'Spectrum.Sheets.diffAnalytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2865/2932] Built SectionLaw (1.6s)
+info: submission/SectionLaw.lean:68:0: 'Spectrum.tupleEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SectionLaw.lean:69:0: 'Spectrum.tableBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SectionLaw.lean:70:0: 'Spectrum.lawOfRealized' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SectionLaw.lean:71:0: 'Spectrum.vectorSingleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SectionLaw.lean:72:0: 'Spectrum.vectorPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SectionLaw.lean:73:0: 'Spectrum.vectorTriple' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2866/2932] Built ScalarStep (1.7s)
+info: submission/ScalarStep.lean:55:0: 'Spectrum.Sheets.jets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ScalarStep.lean:56:0: 'Spectrum.Sheets.selectLast' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2867/2932] Built Realization (1.4s)
+info: submission/Realization.lean:61:0: 'Spectrum.transportBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Realization.lean:62:0: 'Spectrum.realizedVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2868/2932] Built Recipes (1.7s)
+info: submission/Recipes.lean:59:0: 'Spectrum.Sheets.buildCons' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Recipes.lean:60:0: 'Spectrum.Sheets.pointAnalytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Recipes.lean:61:0: 'Spectrum.Sheets.insertAnalytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Recipes.lean:62:0: 'Spectrum.Sheets.insertEnv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Recipes.lean:63:0: 'Spectrum.Sheets.insertId' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2869/2932] Built SectionBounds (1.7s)
+info: submission/SectionBounds.lean:64:0: 'Spectrum.closureOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SectionBounds.lean:65:0: 'Spectrum.conditionalBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SectionBounds.lean:66:0: 'Spectrum.pairBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SectionBounds.lean:67:0: 'Spectrum.coordIngleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SectionBounds.lean:68:0: 'Spectrum.sectionBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SectionBounds.lean:69:0: 'Spectrum.topConstraint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2870/2932] Built Eliminate (1.8s)
+info: submission/Eliminate.lean:57:0: 'Spectrum.Sheets.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2871/2932] Built ProductLaw (1.4s)
+info: submission/ProductLaw.lean:73:0: 'Spectrum.productMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ProductLaw.lean:74:0: 'Spectrum.productBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ProductLaw.lean:75:0: 'Spectrum.productVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ProductLaw.lean:76:0: 'Spectrum.combineRealizations' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2872/2932] Built BitCarriers (1.5s)
+info: submission/BitCarriers.lean:69:0: 'Spectrum.binaryBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BitCarriers.lean:70:0: 'Spectrum.constantBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BitCarriers.lean:71:0: 'Spectrum.binaryRealization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BitCarriers.lean:72:0: 'Spectrum.carryBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2873/2932] Built FaceRealization (2.3s)
+info: submission/FaceRealization.lean:51:0: 'Spectrum.allSubsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/FaceRealization.lean:52:0: 'Spectrum.faceFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/FaceRealization.lean:53:0: 'Spectrum.faceRealization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/FaceRealization.lean:54:0: 'Spectrum.entireTopFace' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2874/2932] Built SupportedFibers (1.5s)
+info: submission/SupportedFibers.lean:63:0: 'Spectrum.supportSumLe' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SupportedFibers.lean:64:0: 'Spectrum.supportBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SupportedFibers.lean:65:0: 'Spectrum.noExtra' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SupportedFibers.lean:66:0: 'Spectrum.inputRecover' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2875/2932] Built MatchingLaw (1.7s)
+info: submission/MatchingLaw.lean:63:0: 'Spectrum.matchSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/MatchingLaw.lean:64:0: 'Spectrum.sectionMatching' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2876/2932] Built LogCertificates (1.5s)
+info: submission/LogCertificates.lean:44:0: 'Spectrum.logLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LogCertificates.lean:45:0: 'Spectrum.binaryNinth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LogCertificates.lean:46:0: 'Spectrum.logCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LogCertificates.lean:47:0: 'Spectrum.binaryCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LogCertificates.lean:48:0: 'Spectrum.threeLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2877/2932] Built HeavyAtom (1.8s)
+info: submission/HeavyAtom.lean:81:0: 'Spectrum.binaryChord' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/HeavyAtom.lean:82:0: 'Spectrum.heavyExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/HeavyAtom.lean:83:0: 'Spectrum.complementMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/HeavyAtom.lean:84:0: 'Spectrum.atomEntropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/HeavyAtom.lean:85:0: 'Spectrum.halfHeavy' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2878/2932] Built LightCode (1.6s)
+info: submission/LightCode.lean:67:0: 'Spectrum.decoding' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LightCode.lean:68:0: 'Spectrum.pickSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LightCode.lean:69:0: 'Spectrum.tailTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LightCode.lean:70:0: 'Spectrum.priceTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2879/2932] Built CodeCost (1.7s)
+info: submission/CodeCost.lean:66:0: 'Spectrum.centralExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CodeCost.lean:67:0: 'Spectrum.centralEvents' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CodeCost.lean:68:0: 'Spectrum.paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2880/2932] Built BillAverage (1.5s)
+info: submission/BillAverage.lean:62:0: 'Spectrum.extraAverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BillAverage.lean:63:0: 'Spectrum.costRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BillAverage.lean:64:0: 'Spectrum.billAverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2881/2932] Built CodeInequality (1.4s)
+info: submission/CodeInequality.lean:52:0: 'Spectrum.codeInequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2882/2932] Built SmallLight (1.8s)
+info: submission/SmallLight.lean:45:0: 'Spectrum.feeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SmallLight.lean:46:0: 'Spectrum.logEighty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SmallLight.lean:47:0: 'Spectrum.smallBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SmallLight.lean:48:0: 'Spectrum.smallLight' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2883/2932] Built CentralMass (1.8s)
+info: submission/CentralMass.lean:52:0: 'Spectrum.hitSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CentralMass.lean:53:0: 'Spectrum.centralMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CentralMass.lean:54:0: 'Spectrum.centralRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2884/2932] Built TailCap (1.5s)
+info: submission/TailCap.lean:44:0: 'Spectrum.disjointMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TailCap.lean:45:0: 'Spectrum.componentCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TailCap.lean:46:0: 'Spectrum.jointCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2885/2932] Built GroupEntropy (1.5s)
+info: submission/GroupEntropy.lean:77:0: 'Spectrum.twoPick' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/GroupEntropy.lean:78:0: 'Spectrum.threeMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/GroupEntropy.lean:79:0: 'Spectrum.groupThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/GroupEntropy.lean:80:0: 'Spectrum.tinyTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2886/2932] Built Majorization (1.7s)
+info: submission/Majorization.lean:56:0: 'Spectrum.atomConcave' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Majorization.lean:57:0: 'Spectrum.mixAtoms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Majorization.lean:58:0: 'Spectrum.threeCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Majorization.lean:59:0: 'Spectrum.cappedTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2887/2932] Built ForbiddenRegion (1.5s)
+info: submission/ForbiddenRegion.lean:43:0: 'Spectrum.matchingExclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ForbiddenRegion.lean:44:0: 'Spectrum.coordExclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ForbiddenRegion.lean:45:0: 'Spectrum.excludedBand' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2888/2932] Built Dilution (1.6s)
+info: submission/Dilution.lean:68:0: 'Spectrum.diluteNone' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Dilution.lean:69:0: 'Spectrum.diluteSome' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Dilution.lean:70:0: 'Spectrum.diluteBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Dilution.lean:71:0: 'Spectrum.gatedBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2889/2932] Built EntropyCone (1.4s)
+info: submission/EntropyCone.lean:75:0: 'Spectrum.entropicAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/EntropyCone.lean:76:0: 'Spectrum.emptyZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/EntropyCone.lean:77:0: 'Spectrum.repeatEntropic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/EntropyCone.lean:78:0: 'Spectrum.dilutionRealized' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/EntropyCone.lean:79:0: 'Spectrum.dilutionLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/EntropyCone.lean:80:0: 'Spectrum.coneAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2890/2932] Built XorPlane (1.0s)
+info: submission/XorPlane.lean:47:0: 'Spectrum.countXor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/XorPlane.lean:48:0: 'Spectrum.xorMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/XorPlane.lean:49:0: 'Spectrum.xorRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2891/2932] Built CoordinateBody (1.9s)
+info: submission/CoordinateBody.lean:45:0: 'Spectrum.byKind' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CoordinateBody.lean:46:0: 'Spectrum.coordsSection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CoordinateBody.lean:47:0: 'Spectrum.xorValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2892/2932] Built MissingSegment (1.9s)
+info: submission/MissingSegment.lean:46:0: 'Spectrum.sectionLineMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/MissingSegment.lean:47:0: 'Spectrum.missingSegment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/MissingSegment.lean:48:0: 'Spectrum.fullTopSegment' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2893/2932] Built BiasedSquare (1.7s)
+info: submission/BiasedSquare.lean:52:0: 'Spectrum.coinBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BiasedSquare.lean:53:0: 'Spectrum.projectionBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BiasedSquare.lean:54:0: 'Spectrum.squareBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BiasedSquare.lean:55:0: 'Spectrum.outputMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BiasedSquare.lean:56:0: 'Spectrum.jointCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2894/2932] Built BooleanCosts (1.7s)
+info: submission/BooleanCosts.lean:51:0: 'Spectrum.atomMul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BooleanCosts.lean:52:0: 'Spectrum.atomNone' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BooleanCosts.lean:53:0: 'Spectrum.splitCoin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BooleanCosts.lean:54:0: 'Spectrum.andOrCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BooleanCosts.lean:55:0: 'Spectrum.andOrMixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BooleanCosts.lean:56:0: 'Spectrum.andOrOther' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2895/2932] Built TwinDiagrams (1.4s)
+info: submission/TwinDiagrams.lean:61:0: 'Spectrum.twinRealized' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TwinDiagrams.lean:62:0: 'Spectrum.pairExchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TwinDiagrams.lean:63:0: 'Spectrum.jointInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TwinDiagrams.lean:64:0: 'Spectrum.jointOutput' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2896/2932] Built TwinShape (2.8s)
+info: submission/TwinShape.lean:47:0: 'Spectrum.twinShape' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2897/2932] Built TwoBlocks (1.9s)
+info: submission/TwoBlocks.lean:56:0: 'Spectrum.andOrBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TwoBlocks.lean:57:0: 'Spectrum.parityMixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TwoBlocks.lean:58:0: 'Spectrum.parityBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2898/2932] Built GainBounds (1.7s)
+info: submission/GainBounds.lean:62:0: 'Spectrum.gainPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/GainBounds.lean:63:0: 'Spectrum.lossCompare' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/GainBounds.lean:64:0: 'Spectrum.coinContinuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/GainBounds.lean:65:0: 'Spectrum.gainContinuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/GainBounds.lean:66:0: 'Spectrum.lossContinuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/GainBounds.lean:67:0: 'Spectrum.selectGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/GainBounds.lean:68:0: 'Spectrum.selectLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2899/2932] Built BitBudget (3.5s)
+info: submission/BitBudget.lean:57:0: 'Spectrum.logHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BitBudget.lean:58:0: 'Spectrum.coinNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BitBudget.lean:59:0: 'Spectrum.coinUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BitBudget.lean:60:0: 'Spectrum.budgetLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BitBudget.lean:61:0: 'Spectrum.freeBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BitBudget.lean:62:0: 'Spectrum.freeBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2900/2932] Built RealizedPrism (3.0s)
+info: submission/RealizedPrism.lean:48:0: 'Spectrum.combineShapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RealizedPrism.lean:49:0: 'Spectrum.blockFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RealizedPrism.lean:50:0: 'Spectrum.gainWidth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RealizedPrism.lean:51:0: 'Spectrum.realizedPrism' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2901/2932] Built DiagramPush (1.7s)
+info: submission/DiagramPush.lean:47:0: 'Spectrum.supportSame' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/DiagramPush.lean:48:0: 'Spectrum.pushBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/DiagramPush.lean:49:0: 'Spectrum.pushVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/DiagramPush.lean:50:0: 'Spectrum.pushIndependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2902/2932] Built ColoredGrid (1.6s)
+info: submission/ColoredGrid.lean:80:0: 'Spectrum.diagramRealized' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ColoredGrid.lean:81:0: 'Spectrum.matchImage' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ColoredGrid.lean:82:0: 'Spectrum.extractDiagram' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2903/2932] Built GridEntropy (1.8s)
+info: submission/GridEntropy.lean:45:0: 'Spectrum.gridInputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/GridEntropy.lean:46:0: 'Spectrum.gridRecovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/GridEntropy.lean:47:0: 'Spectrum.gridTight' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2904/2932] Built IntervalData (2.5s)
+info: submission/IntervalData.lean:60:0: 'Spectrum.carryAny' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/IntervalData.lean:61:0: 'Spectrum.paddingEntropic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2905/2932] Built IntervalFormula (8.0s)
+info: submission/IntervalFormula.lean:60:0: 'Spectrum.paddingFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/IntervalFormula.lean:61:0: 'Spectrum.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/IntervalFormula.lean:62:0: 'Spectrum.sectionSegments' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2906/2932] Built Posterior (1.7s)
+info: submission/Posterior.lean:58:0: 'Spectrum.posteriorSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Posterior.lean:59:0: 'Spectrum.posteriorEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2907/2932] Built Statistic (1.5s)
+info: submission/Statistic.lean:50:0: 'Spectrum.statisticBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2908/2932] Built CommonStatistic (1.9s)
+info: submission/CommonStatistic.lean:62:0: 'Spectrum.posteriorSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CommonStatistic.lean:63:0: 'Spectrum.posteriorDetermined' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CommonStatistic.lean:64:0: 'Spectrum.doubleMarkov' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CommonStatistic.lean:65:0: 'Spectrum.betweenBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2909/2932] Built EdgeEquality (2.0s)
+info: submission/EdgeEquality.lean:49:0: 'Spectrum.compressedBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/EdgeEquality.lean:50:0: 'Spectrum.edgeEquality' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2910/2932] Built BalanceRoot (1.9s)
+info: submission/BalanceRoot.lean:53:0: 'Spectrum.fullLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BalanceRoot.lean:54:0: 'Spectrum.tuneSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BalanceRoot.lean:55:0: 'Spectrum.tuneZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BalanceRoot.lean:56:0: 'Spectrum.barLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BalanceRoot.lean:57:0: 'Spectrum.barZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2911/2932] Built ParityCorrection (1.6s)
+info: submission/ParityCorrection.lean:55:0: 'Spectrum.oneTight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ParityCorrection.lean:56:0: 'Spectrum.barTight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ParityCorrection.lean:57:0: 'Spectrum.barMetrics' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2912/2932] Built Rectification (1.8s)
+info: submission/Rectification.lean:50:0: 'Spectrum.tightAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Rectification.lean:51:0: 'Spectrum.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Rectification.lean:52:0: 'Spectrum.correctId' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2913/2932] Built GeneratedSet (2.1s)
+info: submission/GeneratedSet.lean:50:0: 'Spectrum.generateAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/GeneratedSet.lean:51:0: 'Spectrum.affineChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/GeneratedSet.lean:52:0: 'Spectrum.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/GeneratedSet.lean:53:0: 'Spectrum.edgeRule' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2914/2932] Built Taper (2.6s)
+info: submission/Taper.lean:56:0: 'Spectrum.coinOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Taper.lean:57:0: 'Spectrum.taperWidth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Taper.lean:58:0: 'Spectrum.taper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Taper.lean:59:0: 'Spectrum.reachContinuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Taper.lean:60:0: 'Spectrum.reachZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2915/2932] Built PC5411Revision (1.0s)
+info: submission/PC5411Revision.lean:57:0: 'Spectrum.chartRegion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PC5411Revision.lean:58:0: 'Spectrum.pc5411_revised' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2916/2932] Built Coded (1.7s)
+info: submission/Coded.lean:80:0: 'Spectrum.Sheets.rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Coded.lean:81:0: 'Spectrum.Sheets.plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Coded.lean:82:0: 'Spectrum.Sheets.minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Coded.lean:83:0: 'Spectrum.Sheets.times' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Coded.lean:84:0: 'Spectrum.Sheets.logTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Coded.lean:85:0: 'Spectrum.Sheets.series' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Coded.lean:86:0: 'Spectrum.Sheets.pslot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Coded.lean:87:0: 'Spectrum.Sheets.xslot' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2917/2932] Built Pattern (1.9s)
+info: submission/Pattern.lean:73:0: 'Spectrum.Sheets.margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Pattern.lean:74:0: 'Spectrum.Sheets.areaLive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Pattern.lean:75:0: 'Spectrum.Sheets.positiveBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2918/2932] Built Residual (1.8s)
+info: submission/Residual.lean:77:0: 'Spectrum.Sheets.rowCode' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Residual.lean:78:0: 'Spectrum.Sheets.colCode' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Residual.lean:79:0: 'Spectrum.Sheets.localLive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Residual.lean:80:0: 'Spectrum.Sheets.rawCode' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Residual.lean:81:0: 'Spectrum.Sheets.targetCode' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Residual.lean:82:0: 'Spectrum.Sheets.residualCode' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2919/2932] Built GridCheck (1.9s)
+info: submission/GridCheck.lean:91:0: 'Spectrum.Sheets.errZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/GridCheck.lean:92:0: 'Spectrum.Sheets.rawGrid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/GridCheck.lean:93:0: 'Spectrum.Sheets.realizeGrid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/GridCheck.lean:94:0: 'Spectrum.Sheets.unpack' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/GridCheck.lean:95:0: 'Spectrum.Sheets.encodeGrid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2920/2932] Built DiscreteSection (1.6s)
+info: submission/DiscreteSection.lean:65:0: 'Spectrum.Sheets.codeSound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/DiscreteSection.lean:66:0: 'Spectrum.Sheets.codeComplete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/DiscreteSection.lean:67:0: 'Spectrum.Sheets.sectionTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/DiscreteSection.lean:68:0: 'Spectrum.Sheets.pc5411_discrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2921/2932] Built Directions (1.6s)
+info: submission/Directions.lean:61:0: 'Spectrum.Sheets.denseNonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Directions.lean:62:0: 'Spectrum.Sheets.direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2922/2932] Built Projection (1.5s)
+info: submission/Projection.lean:51:0: 'Spectrum.Sheets.rayAnalytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Projection.lean:52:0: 'Spectrum.Sheets.upDown' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Projection.lean:53:0: 'Spectrum.Sheets.downUp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Projection.lean:54:0: 'Spectrum.Sheets.downAnalytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Projection.lean:55:0: 'Spectrum.Sheets.slopeAnalytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2923/2932] Built DropDimension (1.7s)
+info: submission/DropDimension.lean:60:0: 'Spectrum.Sheets.dropDim' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2924/2932] Built PatchFamily (1.6s)
+info: submission/PatchFamily.lean:60:0: 'Spectrum.Sheets.familyCountable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PatchFamily.lean:61:0: 'Spectrum.Sheets.localPatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2925/2932] Built NeighborhoodTest (1.7s)
+info: submission/NeighborhoodTest.lean:65:0: 'Spectrum.Sheets.signAnalytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/NeighborhoodTest.lean:66:0: 'Spectrum.Sheets.testAnalytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/NeighborhoodTest.lean:67:0: 'Spectrum.Sheets.testNN' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/NeighborhoodTest.lean:68:0: 'Spectrum.Sheets.localSection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/NeighborhoodTest.lean:69:0: 'Spectrum.Sheets.smallBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2926/2932] Built AnalyticAtlas (1.6s)
+info: submission/AnalyticAtlas.lean:83:0: 'Spectrum.Sheets.certificateSound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/AnalyticAtlas.lean:84:0: 'Spectrum.Sheets.certificateExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/AnalyticAtlas.lean:85:0: 'Spectrum.Sheets.catalogueCountable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/AnalyticAtlas.lean:86:0: 'Spectrum.Sheets.pc5411_charts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2927/2932] Built PatchLaws (1.6s)
+info: submission/PatchLaws.lean:63:0: 'Spectrum.Sheets.lawSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PatchLaws.lean:64:0: 'Spectrum.Sheets.patchLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PatchLaws.lean:65:0: 'Spectrum.Sheets.patchArc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PatchLaws.lean:66:0: 'Spectrum.Sheets.exceptionalCountable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2928/2932] Built OriginalSection (1.6s)
+info: submission/OriginalSection.lean:87:0: 'Spectrum.Sheets.sameLaws' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/OriginalSection.lean:88:0: 'Spectrum.Sheets.sameBody' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/OriginalSection.lean:89:0: 'Spectrum.Sheets.pc5411' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/OriginalSection.lean:90:0: 'Spectrum.Sheets.pc5411_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2929/2932] Built AdditionalRegion (2.3s)
+info: submission/AdditionalRegion.lean:47:0: 'Spectrum.Sheets.budgetBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/AdditionalRegion.lean:48:0: 'Spectrum.Sheets.extendedWidth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/AdditionalRegion.lean:49:0: 'Spectrum.Sheets.extendedBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2930/2932] Built MissingVolume (2.2s)
+info: submission/MissingVolume.lean:50:0: 'Spectrum.Sheets.interpolateXor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/MissingVolume.lean:51:0: 'Spectrum.Sheets.missingBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2931/2932] Built PC5411 (1.4s)
+info: submission/PC5411.lean:37:0: 'Spectrum.Sheets.pc5411_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2932 jobs).

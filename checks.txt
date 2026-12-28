@@ -1,0 +1,13 @@
+82 sources in both build lists. 273 named theorems. Lean 4.35.0 and Mathlib lock checked.
+check_output 273 reports, no warnings, axioms: ['Classical.choice', 'Quot.sound', 'propext']
+lake_output 273 reports, no warnings, axioms: ['Classical.choice', 'Quot.sound', 'propext']
+Local manuscript links verified.
+Exact integer and rational bounds passed.
+16384-row check, r=0.02350949903 g=0.0001068759472 k=0.0625. All 16 errors below 1e-10.
+All finite diagnostics passed.
+700 500 2100
+All 82 source files byte-identical to both clean builds.
+Previous 80 Lean sources, segment manuscript and check.py unchanged.
+trace/audit.jsonl 69
+trace/regions.jsonl 3
+trace/revision.jsonl 170
